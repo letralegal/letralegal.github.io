@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.letralegal.notesfer",
+        "sha256_cert_fingerprints": ["B3:BA:F3:35:19:14:85:3D:BE:FB:EB:D4:A4:31:CF:31:5B:87:B2:AA:F4:62:4E:B7:4D:76:00:91:63:D4:20:D0"]
+      }
+    }]
